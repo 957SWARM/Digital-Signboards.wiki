@@ -1,4 +1,3 @@
-### Welcome to the Digital-Signboards wiki!
+## Welcome to the Bling Board (aka Digital-Signboards) wiki!
 
-* item 1
-* item 2
+This wiki will tell you everything you need to know to get started with programming LED boards.

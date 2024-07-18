@@ -1,5 +1,3 @@
-## Hardware Overview
-
 ### LED Board
 The LED board used is [Adafruit's Medium 16x32 RGB LED matrix panel](https://www.adafruit.com/product/420). The current robot uses two 16x32 boards chained together to make a 16x64 board.
 

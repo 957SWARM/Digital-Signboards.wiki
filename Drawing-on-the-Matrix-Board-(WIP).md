@@ -1,5 +1,28 @@
+## Sketching Your Image
+Drawing the picture before programming it speeds up the tedious drawing process. A free website that allows the programmer to get a great visual representation of the image before it's drawn is [Pixilart.com](https://www.pixilart.com/draw). There are probably other, more professional programs that can accomplish this better, but this is the best one I found. 
+
+**Drawing using Pixilart (or a similar app) is recommended for drawing with commands and required for drawing using arrays.**
+
+To draw using Pixilart:
+- Go to https://www.pixilart.com/draw
+- Go to “File” in the top left corner
+- Select “Resize Drawing”
+- Change the dimensions to match your board (The LED board 957 uses is 2 16x32 boards laid horizontally next to each other, so the dimensions would be 16x64) 
+- Use the bucket tool to color everything black, since black is the default color of your board—if a light is black, the light is completely off.
+- Draw the picture you want
+
+If drawing using commands, when you’ve finished your drawing, check the coordinates in the “Options" tab on the left-hand side of the screen and transfer them over to your matrix command. Subtract one from both coordinates before plugging them in, as the origin in Pixilart is (1,1) while the LED matrix board's origin is (0,0). (If the coordinates in Pixilart say (4,7) the coordinates you plug in should be (3,6).)  
+
+If drawing using arrays, go to "File" in the top left corner, select "Export/Download", and hit "Download .png". 
+
+To find the color of a pixel, go to the “Colors” tab and select the color you want by using the Color Picker Tool. The tab will give you the RGB values of said color. 
+
+**YOU DO NOT NEED TO PUBLISH YOUR ART TO PIXILART TO SAVE THE DRAWING!** Download the image as a .png or .pixil and then import the file when you want to work on it again if you don't want to create an account or publish your work.
+
+
+
 ## Drawing Using Commands
-(For a full list of drawing commands with this LED Matrix board, check out [the official documentation](https://learn.adafruit.com/32x16-32x32-rgb-led-matrix/library).)
+(For a full list of drawing commands with this LED Matrix board, check out [the official documentation](https://learn.adafruit.com/32x16-32x32-rgb-led-matrix/library).
 
 Here is the pixel drawing command:
 ```
@@ -84,5 +107,5 @@ To create an image that can move linearly, use variables in a for() loop. For ex
 
 Having the ability to move a picture off or on the screen can make transitions into another picture look more satisfying.
 
-## Drawing using arrays
-Drawing using commands can be tedious and time-consuming. A way to make this 
+## Drawing Using Arrays
+Drawing using commands can be tedious and time-consuming. A way to significantly speed up the drawing process is to draw the image using an array.

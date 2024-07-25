@@ -13,7 +13,7 @@ To draw using Pixilart:
 
 If drawing using commands, when you’ve finished your drawing, check the coordinates in the “Options" tab on the left-hand side of the screen and transfer them over to your matrix command. Subtract one from both coordinates before plugging them in, as the origin in Pixilart is (1,1) while the LED matrix board's origin is (0,0). (If the coordinates in Pixilart say (4,7) the coordinates you plug in should be (3,6).)  
 
-If drawing using arrays, go to "File" in the top left corner, select "Export/Download", and hit "Download .png". 
+If drawing using arrays, go to "File" in the top left corner, select "Export/Download", and hit "Download .png". The .png image you get is what you will put in the array converter.
 
 To find the color of a pixel, go to the “Colors” tab and select the color you want by using the Color Picker Tool. The tab will give you the RGB values of said color. 
 
@@ -108,4 +108,10 @@ To create an image that can move linearly, use variables in a for() loop. For ex
 Having the ability to move a picture off or on the screen can make transitions into another picture look more satisfying.
 
 ## Drawing Using Arrays
-Drawing using commands can be tedious and time-consuming. A way to significantly speed up the drawing process is to draw the image using an array.
+Drawing using commands can be tedious and time-consuming. A way that was theoretically faster was to write a program that converted image files into C arrays. Turns out, Github user notisrac had already made a tool that does exactly this and much more! Huge thanks to notisrac for saving me and potentially others a lot of time that would have been spent programming each line and pixel.
+
+Here's how you do it:
+-Go to [notisrac's File to C style array converter](https://notisrac.github.io/FileToCArray/)
+-Press "Choose File" and upload the image you want to put on your LED board
+-
+ 

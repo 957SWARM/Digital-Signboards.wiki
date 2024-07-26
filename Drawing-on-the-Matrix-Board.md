@@ -1,5 +1,5 @@
 ## Sketching Your Image
-Drawing the picture before programming it speeds up the tedious drawing process. A free website that allows the programmer to get a great visual representation of the image before it's drawn is [Pixilart.com](https://www.pixilart.com/draw). There are probably other, more professional programs that can accomplish this better, but this is the best one I found. 
+Drawing the picture before programming speeds up the tedious drawing process. A free website that allows the programmer to get a great visual representation of the image before it's drawn is [Pixilart.com](https://www.pixilart.com/draw). There are probably other, more professional programs that can accomplish this better, but this is the best one I found. 
 
 **Drawing using Pixilart (or a similar app) is recommended for drawing with commands and required for drawing using arrays.**
 
@@ -11,9 +11,9 @@ To draw using Pixilart:
 - Use the bucket tool to color everything black, since black is the default color of your board—if a light is black, the light is completely off.
 - Draw the picture you want
 
-If drawing using commands, when you’ve finished your drawing, check the coordinates in the “Options" tab on the left-hand side of the screen and transfer them over to your matrix command. Subtract one from both coordinates before plugging them in, as the origin in Pixilart is (1,1) while the LED matrix board's origin is (0,0). (If the coordinates in Pixilart say (4,7) the coordinates you plug in should be (3,6).)  
+**If drawing using commands:** When you’ve finished your drawing, check the coordinates in the “Options" tab on the left-hand side of the screen and transfer them over to your matrix command. Subtract one from both coordinates before plugging them in, as the origin in Pixilart is (1,1) while the LED matrix board's origin is (0,0). (If the coordinates in Pixilart say (4,7) the coordinates you plug in should be (3,6).)  
 
-If drawing using arrays, go to "File" in the top left corner, select "Export/Download", and hit "Download .png". The .png image you get is what you will put in the array converter.
+**If drawing using arrays:** Go to "File" in the top left corner, select "Export/Download", and hit "Download .png". The .png image you get is what you will put in the array converter.
 
 To find the color of a pixel, go to the “Colors” tab and select the color you want by using the Color Picker Tool. The tab will give you the RGB values of said color. 
 

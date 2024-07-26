@@ -111,15 +111,15 @@ Having the ability to move a picture off or on the screen can make transitions i
 Drawing using commands can be tedious and time-consuming. A way that was theoretically faster was to write a program that converted image files into C arrays. Turns out, Github user notisrac had already made a tool that does exactly this and much more! Huge thanks to notisrac for saving me and potentially others a lot of time that would have been spent programming each line and pixel.
 
 Here's how you do it:
--Go to [notisrac's File to C style array converter](https://notisrac.github.io/FileToCArray/)
+- Go to [notisrac's File to C style array converter](https://notisrac.github.io/FileToCArray/)
 
--Press "Choose File" and upload the image you want to put on your LED board
+- Press "Choose File" and upload the image you want to put on your LED board
 
--Change the data type from "int" to "byte". Your conversion settings should look like this:
+- Change the data type from "int" to "byte". Your conversion settings should look like this:
 
 ![image](https://github.com/user-attachments/assets/128148d5-e839-4e04-8c1e-4045a1ca739a)
 
--Press convert, copy the output, and paste it into your program. Here is an example of what the output should be similar to, in the form of my recreation of the 2024 FRC "Crescendo" logo:
+- Press convert, copy the output, and paste it into your program. Here is an example of what the output should be similar to, in the form of my recreation of the 2024 FRC "Crescendo" logo:
 
 ```
 #define CRESCENDO_HEIGHT 16
@@ -147,7 +147,7 @@ static const byte crescendo[] PROGMEM  = {
 ```
 Make sure to put anything that starts with `#define` at the beginning of the code, and that the first character after #define is NOT a number.
 
--Write the following code to decompile, show, and draw the array: 
+- Write the following code to decompile, show, and draw the array: 
 
 ```
 //WRITE THE FOLLOWING BEFORE YOUR ARRAY: 

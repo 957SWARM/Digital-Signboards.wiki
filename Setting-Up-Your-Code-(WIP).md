@@ -1,0 +1,6 @@
+- Talk about setup code
+    - Pin setup
+    - Variables you'll need
+    - Initialize Matrix
+- Talk about libraries you need to download in the arduino ide
+- `holdup();` function

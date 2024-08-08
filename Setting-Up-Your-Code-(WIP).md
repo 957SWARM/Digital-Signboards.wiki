@@ -6,11 +6,14 @@ The two libraries used are the Wire library and the [Adafruit Protomatter](https
 #include <Adafruit_Protomatter.h> 
 ```
 
-## Setting up pins
+## Setting up the Pins and the Protomatter
+This is a summary of [Adafruit's documentation.](https://learn.adafruit.com/adafruit-protomatter-rgb-matrix-library/arduino-library) Please read it if you need more details.
+
+## Initializing the Matrix
+
 
 ## Recommended Variables
 
-## Initializing the Matrix
 
 ## A Better Delay Function
 

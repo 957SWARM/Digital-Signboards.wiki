@@ -1,4 +1,4 @@
-So, you've drawn a bunch of animations. Now what?
+So, you've drawn a bunch of pictures and animations. Now what?
 
 - How to cycle through images
 - Restate free functions 

@@ -1,5 +1,5 @@
 ## Sketching Your Image
-Drawing the picture before programming speeds up the tedious drawing process. A free website that allows the programmer to get a great visual representation of the image before it's drawn is [Pixilart.com](https://www.pixilart.com/draw). There are probably other, more professional programs that can accomplish this better, but this is the best one I found. 
+Drawing the picture before programming speeds up the tedious drawing process. Two free websites that allows the programmer to get a great visual representation of an image before it's drawn are [Pixilart.com](https://www.pixilart.com/draw) and [Piskelapp.com](https://www.piskelapp.com/p/create/sprite/). Both are essentially the same apps, but with different workflows that benefit different people. There are probably other, more professional programs that can accomplish this better, but this is the best one I found. I will be walking through drawing using Pixelart, but instructions will be similar for every pixel art app.
 
 **Drawing using Pixilart (or a similar app) is recommended for drawing with commands and required for drawing using arrays.**
 
@@ -7,7 +7,7 @@ To draw using Pixilart:
 - Go to https://www.pixilart.com/draw
 - Go to “File” in the top left corner
 - Select “Resize Drawing”
-- Change the dimensions to match your board (The LED board 957 uses is 2 16x32 boards laid horizontally next to each other, so the dimensions would be 16x64) 
+- Change the dimensions to match your board (The LED board we use is 2 16x32 boards laid horizontally next to each other, so the dimensions would be 16x64) 
 - Use the bucket tool to color everything black, since black is the default color of your board—if a light is black, the light is completely off.
 - Draw the picture you want
 
